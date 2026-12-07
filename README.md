@@ -1,6 +1,6 @@
-# React Portfolio Website — Responsive & Animated Edition
+# Hastings Patrick Msokera — Portfolio
 
-A React + Vite reconstruction of the portfolio tutorial. The original tutorial video is the visual reference; this project is a reimplementation, not the creator's original source files.
+A responsive React + Vite portfolio for Hastings Patrick Msokera, built from his professional CV.
 
 ## What's improved
 
@@ -34,11 +34,15 @@ npm run preview
 ## Personalise the content
 
 - Edit `src/data/portfolioData.js` for profile text, skills, services, education, experience and project cards.
-- Replace `src/assets/tutorial-avatar.jpg` with your own profile photo and update the import in `src/App.jsx` if the filename changes.
-- Add your CV as `public/cv.pdf`.
-- Update social profile URLs in `SocialLinks` inside `src/App.jsx`.
+- Replace `src/assets/me.webp` with an optimised WebP profile photo if needed.
+- The CV is available at `public/Hastingss Patrick Msokera CV.pdf`.
+- Update social profile URLs in `src/data/portfolioData.js`.
 - Configure EmailJS using the variables in `.env.example` if you want the contact form to send messages directly.
 
-## Notes
+## Quality checks
 
-The sample portfolio content is placeholder content. Replace sample education, experience, project descriptions, links and testimonials with accurate information before publishing. The project cards currently use CSS mockups as preview artwork; add real project screenshots when available.
+```bash
+npm run lint
+npm test
+npm run build
+```

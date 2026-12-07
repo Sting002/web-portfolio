@@ -1408,3 +1408,67 @@ textarea {
     opacity: 1;
   }
 }
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 900px;
+  margin: auto;
+}
+.achievement-card {
+  min-height: 190px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  background: #fff;
+}
+.achievement-card svg {
+  width: 30px;
+  height: 30px;
+  color: #b49a50;
+  margin-bottom: 16px;
+}
+.achievement-card p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #777;
+  margin: 0;
+}
+.project-info small {
+  display: block;
+  color: #999;
+  font-size: 10px;
+  margin: 5px 0;
+}
+.project-unavailable {
+  position: absolute;
+  right: 18px;
+  bottom: 20px;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: #c8c8c8;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+.project-unavailable svg {
+  width: 15px;
+}
+.contact-details .contact-card[href] {
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid #c49b1c;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+  .achievement-card {
+    min-height: 0;
+  }
+}
