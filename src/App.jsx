@@ -6,7 +6,7 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import { ArrowDown, ArrowDownRight, ArrowUpRight, BriefcaseBusiness, CalendarDays, CheckCircle2, Code2, Download, Github, GraduationCap, Instagram, Linkedin, Mail, MapPin, Menu, Monitor, Palette, Send, X, ExternalLink } from 'lucide-react';
 import { profile, skills, services, education, experience, projects, testimonials } from './data/portfolioData';
-import avatar from './assets/tutorial-avatar.jpg';
+import avatar from './assets/me.jpg';
 
 const navItems = ['Home', 'About', 'Skills', 'Services', 'Portfolio', 'Contact'];
 
@@ -25,7 +25,7 @@ function useReveal(dependencies = []) {
 function Header() {
   const [open, setOpen] = useState(false);
   return <header className="header"><div className="container nav-wrap">
-    <a className="brand" href="#home" onClick={() => setOpen(false)}>Smith<span>.</span></a>
+    <a className="brand" href="#home" onClick={() => setOpen(false)}>HM<span>.</span></a>
     <button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
     <nav className={open ? 'nav open' : 'nav'}>{navItems.map(item => <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setOpen(false)}>{item}</a>)}</nav>
   </div></header>;

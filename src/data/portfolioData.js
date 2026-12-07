@@ -1,9 +1,9 @@
 export const profile = {
-  name: 'John Smith',
-  role: 'Visual Designer',
+  name: 'Hastings Msokera',
+  role: 'Data Analyst | Business Analyst | AI Engineer',
   intro: 'I am a creative designer based in New York, and I am very passionate and dedicated to my work.',
-  email: 'hello@example.com',
-  location: 'New York, USA',
+  email: 'hastingspatrickmsokera@gmail.com',
+  location: 'Zimbawe , Harare',
   // Replace this with your own CV file in the public folder.
   cv: '/cv.pdf',
 };
