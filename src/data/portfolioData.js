@@ -63,10 +63,10 @@ export const services = [
 
 export const education = [
   {
-    title: 'Bachelor of Science Honours in Computer Science',
+    title: 'Bachelor of Science Honours in Computer Science [Second upper Class]',
     place: 'Africa University',
     period: 'September 2021 – June 2025',
-    detail: 'Completed degree in Harare, Zimbabwe.',
+    detail: 'Completed degree in Mutare, Zimbabwe.',
   },
   {
     title: 'Malawi School Certificate of Education',
